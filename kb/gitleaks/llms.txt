@@ -1,0 +1,7 @@
+# Gitleaks Gotchas
+
+> Known Gitleaks secret-scanning patterns that cause misleading findings or silent false positives.
+
+## Entries
+
+- [Gitleaks private-key rule spans from one fixture's BEGIN to a later fixture's END](private-key-rule-spans-to-a-later-fixtures-end-marker.md): the lazy `[\s\S-]{64,}?` body crosses lines, so a short fake PEM is flagged only because another BEGIN/END pair appears later in the file; build the markers at runtime and check with the rule's regex in Node. HIGH.
