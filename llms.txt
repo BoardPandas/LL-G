@@ -185,7 +185,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [SQLite index](kb/sqlite/llms.txt): SQLite query and data integrity gotchas (7 entries)
 
 ### Postgres
-- [Postgres index](kb/postgres/llms.txt): PostgreSQL schema/DDL, query and connection-pooling gotchas (55 entries)
+- [Postgres index](kb/postgres/llms.txt): PostgreSQL schema/DDL, query and connection-pooling gotchas (56 entries)
 
 ### M365 Admin Center
 - [M365 Admin Center index](kb/m365-admin/llms.txt): Integrated Apps / Office add-in centralized deployment gotchas (1 entry)
@@ -215,7 +215,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Northflank index](kb/northflank/llms.txt): Northflank deployment + addon gotchas (11 entries)
 
 ### Railway
-- [Railway index](kb/railway/llms.txt): Railway platform gotchas (21 entries)
+- [Railway index](kb/railway/llms.txt): Railway platform gotchas (22 entries)
 
 ### Fly.io
 - [Fly.io index](kb/fly/llms.txt): Fly.io Machines, secrets and flyctl deploy gotchas (1 entry)
