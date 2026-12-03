@@ -194,7 +194,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Intune index](kb/intune/llms.txt): Microsoft Intune endpoint-policy + app-management gotchas (9 entries)
 
 ### Azure
-- [Azure index](kb/azure/llms.txt): Azure ARM and Az PowerShell gotchas (2 entries)
+- [Azure index](kb/azure/llms.txt): Azure ARM and Az PowerShell gotchas (3 entries)
 
 ### Hyper-V
 - [Hyper-V index](kb/hyper-v/llms.txt): Hyper-V virtualization gotchas (1 entry)
