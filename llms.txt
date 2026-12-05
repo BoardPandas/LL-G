@@ -50,7 +50,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [pnpm index](kb/pnpm/llms.txt): pnpm workspace + linker + override gotchas (17 entries)
 
 ### LLM Integration
-- [LLM Integration index](kb/llm-integration/llms.txt): LLM / reasoning-model streaming + tool-calling gotchas (12 entries)
+- [LLM Integration index](kb/llm-integration/llms.txt): LLM / reasoning-model streaming + tool-calling gotchas (13 entries)
 
 ### MCP (Model Context Protocol)
 - [MCP index](kb/mcp/llms.txt): Model Context Protocol server/host integration gotchas (46 entries)
@@ -215,7 +215,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Northflank index](kb/northflank/llms.txt): Northflank deployment + addon gotchas (11 entries)
 
 ### Railway
-- [Railway index](kb/railway/llms.txt): Railway platform gotchas (24 entries)
+- [Railway index](kb/railway/llms.txt): Railway platform gotchas (25 entries)
 
 ### Fly.io
 - [Fly.io index](kb/fly/llms.txt): Fly.io Machines, secrets and flyctl deploy gotchas (1 entry)
