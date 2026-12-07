@@ -44,16 +44,16 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [SSE index](kb/sse/llms.txt): Server-Sent Events gotchas on both sides of the wire (1 entry)
 
 ### Node.js
-- [Node.js index](kb/nodejs/llms.txt): Node.js runtime gotchas: process exit and signal forwarding, stdout draining, per-process vs per-listener wiring (38 entries)
+- [Node.js index](kb/nodejs/llms.txt): Node.js runtime gotchas: process exit and signal forwarding, stdout draining, per-process vs per-listener wiring (42 entries)
 
 ### pnpm
 - [pnpm index](kb/pnpm/llms.txt): pnpm workspace + linker + override gotchas (17 entries)
 
 ### LLM Integration
-- [LLM Integration index](kb/llm-integration/llms.txt): LLM / reasoning-model streaming + tool-calling gotchas (15 entries)
+- [LLM Integration index](kb/llm-integration/llms.txt): LLM / reasoning-model streaming + tool-calling gotchas (18 entries)
 
 ### MCP (Model Context Protocol)
-- [MCP index](kb/mcp/llms.txt): Model Context Protocol server/host integration gotchas (46 entries)
+- [MCP index](kb/mcp/llms.txt): Model Context Protocol server/host integration gotchas (47 entries)
 
 ### Tailwind CSS
 - [Tailwind CSS index](kb/tailwind/llms.txt): All Tailwind CSS gotchas (12 entries)
@@ -83,7 +83,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [TypeScript index](kb/typescript/llms.txt): TypeScript gotchas: tsconfig include/exclude scoping, date parsing, and which tsc binary actually runs (75 entries)
 
 ### Biome
-- [Biome index](kb/biome/llms.txt): Biome linter/formatter gotchas (6 entries)
+- [Biome index](kb/biome/llms.txt): Biome linter/formatter gotchas (8 entries)
 
 ### Graph API (Microsoft)
 - [Graph API index](kb/graph-api/llms.txt): All Microsoft Graph API gotchas (51 entries)
@@ -107,13 +107,13 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Hono index](kb/hono/llms.txt): Hono routing and middleware gotchas (3 entries)
 
 ### Bash
-- [Bash index](kb/bash/llms.txt): bash shell scripting and pattern-matching gotchas; gh api printing the HTTP error body on STDOUT so the idiomatic `x=$(gh api ... --jq .field 2>/dev/null || true)` captures 404 JSON instead of an empty string (--jq does not filter an error body), which a forgiving endpoint can then swallow -- the contents API ignores a bogus sha when creating a file; and a base64 payload passed as an argv element outgrowing the ~32 KB Windows/msys command-line limit as the target file grows, failing with exit 126 that names the interpreter rather than the payload (39 entries)
+- [Bash index](kb/bash/llms.txt): bash shell scripting and pattern-matching gotchas; gh api printing the HTTP error body on STDOUT so the idiomatic `x=$(gh api ... --jq .field 2>/dev/null || true)` captures 404 JSON instead of an empty string (--jq does not filter an error body), which a forgiving endpoint can then swallow -- the contents API ignores a bogus sha when creating a file; and a base64 payload passed as an argv element outgrowing the ~32 KB Windows/msys command-line limit as the target file grows, failing with exit 126 that names the interpreter rather than the payload (40 entries)
 
 ### gcloud (Google Cloud CLI)
 - [gcloud index](kb/gcloud/llms.txt): Google Cloud CLI gotchas, especially from Git Bash on Windows (2 entries)
 
 ### Git
-- [Git index](kb/git/llms.txt): Git tooling gotchas (25 entries)
+- [Git index](kb/git/llms.txt): Git tooling gotchas (26 entries)
 
 ### Linux
 - [Linux index](kb/linux/llms.txt): Linux server ops, packaging and desktop-session gotchas (12 entries)
@@ -134,7 +134,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [WebRTC index](kb/webrtc/llms.txt): WebRTC negotiation gotchas (6 entries)
 
 ### Chrome
-- [Chrome index](kb/chrome/llms.txt): Google Chrome / Chromium gotchas (5 entries)
+- [Chrome index](kb/chrome/llms.txt): Google Chrome / Chromium gotchas (6 entries)
 
 ### Teams & SharePoint
 - [Teams/SharePoint index](kb/teams-sharepoint/llms.txt): Teams channel operations, file migrations, and SharePoint permissions (3 entries)
@@ -143,7 +143,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Cloudflare index](kb/cloudflare/llms.txt): Cloudflare Workers, Hyperdrive, Pages, and Zero Trust / WARP (Cloudflare One) gotchas, plus a Realtime provisioning trap (41 entries)
 
 ### Docker
-- [Docker index](kb/docker/llms.txt): Docker / docker-compose image and orchestration gotchas (9 entries)
+- [Docker index](kb/docker/llms.txt): Docker / docker-compose image and orchestration gotchas (10 entries)
 
 ### NinjaOne
 - [NinjaOne index](kb/ninjaone/llms.txt): NinjaOne API v2 and MCP tool gotchas (11 entries)
@@ -203,7 +203,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Architecture index](kb/architecture/llms.txt): Cross-service and system-design gotchas (39 entries)
 
 ### Research
-- [Research index](kb/research/llms.txt): Source-verification and web-research gotchas (6 entries)
+- [Research index](kb/research/llms.txt): Source-verification and web-research gotchas (7 entries)
 
 ### Cisco Meraki
 - [Meraki index](kb/meraki/llms.txt): Cisco Meraki Dashboard API and licensing gotchas (4 entries)
@@ -221,7 +221,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Fly.io index](kb/fly/llms.txt): Fly.io Machines, secrets and flyctl deploy gotchas (1 entry)
 
 ### Claude Code
-- [Claude Code index](kb/claude-code/llms.txt): Claude Code configuration and environment gotchas (53 entries)
+- [Claude Code index](kb/claude-code/llms.txt): Claude Code configuration and environment gotchas (59 entries)
 
 ### DNS
 - [DNS index](kb/dns/llms.txt): Provider-agnostic DNS gotchas (2 entries)
@@ -260,7 +260,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [React Native index](kb/react-native/llms.txt): React Native + Expo gotchas (3 entries)
 
 ### GitHub Actions
-- [GitHub Actions index](kb/github-actions/llms.txt): GitHub Actions CI workflow gotchas (20 entries)
+- [GitHub Actions index](kb/github-actions/llms.txt): GitHub Actions CI workflow gotchas (22 entries)
 
 ### Zod
 - [Zod index](kb/zod/llms.txt): Zod schema-validation gotchas (1 entry)
@@ -308,7 +308,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Browser Testing index](kb/browser/llms.txt): Browser test harness gotchas: pointer events, loaded-content readiness and markup-vs-rendered checks (12 entries)
 
 ### Image Generation
-- [Image Generation index](kb/image-gen/llms.txt): AI image generation gotchas: safety-filter triggers and unexpected output (2 entries)
+- [Image Generation index](kb/image-gen/llms.txt): AI image generation gotchas: safety-filter triggers and unexpected output (4 entries)
 
 ### OpenAI Sites
 - [OpenAI Sites index](kb/openai-sites/llms.txt): OpenAI Sites publishing and asset-packaging gotchas (1 entry)
