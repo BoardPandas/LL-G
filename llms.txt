@@ -131,7 +131,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [FFmpeg index](kb/ffmpeg/llms.txt): FFmpeg media timing and verification gotchas (1 entry)
 
 ### WebRTC
-- [WebRTC index](kb/webrtc/llms.txt): WebRTC negotiation gotchas (6 entries)
+- [WebRTC index](kb/webrtc/llms.txt): WebRTC negotiation gotchas (8 entries)
 
 ### Chrome
 - [Chrome index](kb/chrome/llms.txt): Google Chrome / Chromium gotchas (6 entries)
@@ -281,7 +281,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Vitest index](kb/vitest/llms.txt): Vitest gotchas (17 entries)
 
 ### Go
-- [Go index](kb/go/llms.txt): Go HTTP and concurrency gotchas (39 entries)
+- [Go index](kb/go/llms.txt): Go HTTP and concurrency gotchas (40 entries)
 
 ### Web Security
 - [Web Security index](kb/web-security/llms.txt): Framework-agnostic browser/HTTP security-header gotchas (7 entries)
