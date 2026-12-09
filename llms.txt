@@ -89,7 +89,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Graph API index](kb/graph-api/llms.txt): All Microsoft Graph API gotchas (51 entries)
 
 ### Exchange Online
-- [Exchange Online index](kb/exchange-online/llms.txt): Exchange Online (EXO PowerShell / app-only auth) gotchas (11 entries)
+- [Exchange Online index](kb/exchange-online/llms.txt): Exchange Online (EXO PowerShell / app-only auth) gotchas (12 entries)
 
 ### Salesforce
 - [Salesforce index](kb/salesforce/llms.txt): Salesforce SAML SSO, Experience Cloud, JIT and Lightning gotchas (7 entries)
