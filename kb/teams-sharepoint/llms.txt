@@ -2,8 +2,9 @@
 
 > Known Teams and SharePoint patterns that cause failures during channel operations, file migrations, and permission management. See also Graph API entries for channel provisioning, file uploads, and private channels.
 
-## Entries (3)
+## Entries (4)
 
 - MEDIUM [file-copy-async.md](file-copy-async.md): File copy between channels is async (202 response). Only files can be copied -- recreate folders manually first.
 - MEDIUM [channel-name-restrictions.md](channel-name-restrictions.md): Channel names have strict character restrictions and 256-char limit. Teams API has tight rate limits -- add 500ms delays between bulk operations.
 - MEDIUM [site-vs-channel-permissions.md](site-vs-channel-permissions.md): Adding someone to a private channel does NOT grant SharePoint site access. May need to grant both Teams and SharePoint permissions separately.
+- HIGH [sharepoint-download-blocked-names-owner-org.md](sharepoint-download-blocked-names-owner-org.md): "Your organization doesn't allow you to download this file" names the FILE OWNER'S tenant policy, not the viewer's. For a B2B guest, resolve the real owning tenant from the guest's signIns (resourceTenantId under crossTenantAccessType b2bCollaboration) and look it up via findTenantInformationByTenantId, which works app-only.
