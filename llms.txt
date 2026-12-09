@@ -209,7 +209,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Meraki index](kb/meraki/llms.txt): Cisco Meraki Dashboard API and licensing gotchas (4 entries)
 
 ### UniFi (Ubiquiti)
-- [UniFi index](kb/unifi/llms.txt): Ubiquiti UniFi Site Manager API coverage gotchas (1 entry)
+- [UniFi index](kb/unifi/llms.txt): Ubiquiti UniFi Site Manager API coverage gotchas (2 entries)
 
 ### Northflank
 - [Northflank index](kb/northflank/llms.txt): Northflank deployment + addon gotchas (11 entries)

@@ -5,3 +5,4 @@
 ## Entries
 
 - [UniFi Site Manager cloud key only covers that account -- not all client sites](site-manager-cloud-key-coverage.md): The api.ui.com key only exposes its own account's consoles/sites; locally-managed controllers are invisible. If a client's site is absent, verify on-site rather than reporting zero devices. HIGH.
+- [UniFi classic REST networkconf endpoint returns the WireGuard server private key in cleartext](unifi-networkconf-wireguard-key-cleartext.md): Calling network/api/s/default/rest/networkconf to inspect site-to-site VPN config returns the WireGuard server's private key in cleartext, even when only peer/public info was needed. Treat the response as sensitive: filter the key field out, or prefer the integration API when it covers the same data. HIGH.
