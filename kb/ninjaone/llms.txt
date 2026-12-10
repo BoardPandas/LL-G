@@ -2,7 +2,7 @@
 
 Lessons from NinjaOne REST API v2 and the NinjaOne MCP tools.
 
-## Entries (11)
+## Entries (12)
 
 - HIGH [no-adhoc-script-execution.md](no-adhoc-script-execution.md): Script execution has TWO separate blockers - inline scriptContent returns 400 (use a saved scriptId), but a client_credentials key returns 403 "Access key does not have user context" for BOTH inline AND saved scripts, so scripting is entirely unavailable until the key is re-minted via authorization_code. Service control (POST /device/{id}/windows-service/{name}/control) still works without user context.
 - HIGH [volume-query-deviceid-filter-500.md](volume-query-deviceid-filter-500.md): ninjaone_query_volumes with deviceId filter returns HTTP 500 -- use /device/{id}/volumes instead
@@ -15,3 +15,4 @@ Lessons from NinjaOne REST API v2 and the NinjaOne MCP tools.
 - HIGH [activities-lastactivityid-not-a-cursor.md](activities-lastactivityid-not-a-cursor.md): /v2/activities lastActivityId is the highest id in the tenant, not the last id on the page, so olderThan=lastActivityId returns an empty page and a report silently sees one day of data. Page backwards on the smallest id in the page you just received; sourceConfigUid is ignored, filter client-side.
 - MEDIUM [custom-field-definitions-ui-only.md](custom-field-definitions-ui-only.md): POST /v2/device-custom-fields returns 405; definitions are UI-only, values are PATCH-able. Resolve the API name from the label at runtime (newer fields are lowercased), read back after writing, and wrap Ninja-Property-Set in try/catch because it needs ninjarmm-cli.exe and Automations Read/Write.
 - HIGH [A script that runs reg add without /f loops its overwrite prompt into the NinjaOne output log until the disk is full](a-script-that-runs-reg-add-without-f-loops-its-overwrite-prompt-into-the.md): An unattended NinjaOne script that runs `reg add` on a value that already exists, without `/f`, hangs on `Value exists, overwrite(Yes/No)?` and the agent's captured output can loop that prompt…
+- HIGH [dead-refresh-token-expired-token-not-invalid-grant.md](dead-refresh-token-expired-token-not-invalid-grant.md): A dead user-context refresh token returns HTTP 400 expired_token, then invalid_token on every retry, never invalid_grant, so code keyed on invalid_grant retries forever and never asks for a reconnect. Treat any token-endpoint 4xx except 408/429 as reconnect-required. The token appears to have a fixed ~30-day lifetime from sign-in, not an idle timeout.
