@@ -1,6 +1,6 @@
 ---
 tech: supportforge
-tags: [agent, connect, command-socket, self-update, ninjaone, recovery, false-diagnosis]
+tags: [agent, connect, command-socket, self-update, ninjaone, recovery, false-diagnosis, reachability]
 severity: high
 ---
 # "Launch was never delivered" is a stale command socket, not an offline machine — restart the agent service out-of-band
@@ -18,6 +18,20 @@ severity: high
 
 Variant B is commonly triggered by the **agent self-updating mid-session**. A real case: the agent updated itself from 3.0.2.0 to 3.8.5.4, kept heartbeating afterwards (so `list_agents` showed `online`), but its command socket was never re-established, so every connect attempt died at 45s.
 
+**Since SupportForge 4.52.0** the server tracks the command socket separately from the heartbeat, so variant B is reported up front instead of after a 45 s wait:
+
+    B1) "Agent <host> is checking in (last heartbeat: ...), but its command connection is down,
+         so a console launch cannot reach it. No launch was sent. Restarting the agent service
+         will re-establish the command connection."
+        -> refused at once. Same cause and same fix as B.
+
+    B2) "Agent <host> could not be reached. The launch was never delivered: no API instance
+         holds this agent's command socket, so the agent never saw it. ..."
+        -> returned immediately when the launch could not be dispatched (for example while
+           socket presence could not be read). Same fix.
+
+`list_agents` no longer shows such an agent as `online`: `status` now means "a session can be opened", and each agent carries `channels` (`heartbeat`, `command` timestamps) plus a `detail` line such as "Checking in, but the command connection is down (last seen ...); a session cannot be opened". The device list shows a "Command connection down" badge. The reverse also holds: an agent whose heartbeat is failing but whose command socket is up lists as `online`, and `connect_agent` connects with a note that its status is stale.
+
 There is a third, nastier variant: `connect_agent` returns "Already connected to agent ... (session: X)" while every `execute_command` against it returns "Agent is not connected". That is a stale MCP session mapping — disconnect and reconnect.
 
 ## WRONG
@@ -33,7 +47,9 @@ execute_command(agentId, "...")   -> "Agent is not connected"
 
 ## RIGHT
 ```python
-# 1. Read the error text. "launch was never delivered" == machine is UP.
+# 1. Read the error text. "launch was never delivered" or (4.52.0+) "checking in, but its
+#    command connection is down" == machine is UP. On 4.52.0+, list_agents' `detail` and
+#    `channels.command` say the same before you even try to connect.
 #    Confirm independently before acting - a second agent is the cleanest cross-check.
 #    If SupportForge and NinjaOne both went quiet within seconds of each other,
 #    the MACHINE dropped. If only SupportForge is quiet, the SOCKET is stale.
@@ -47,8 +63,9 @@ POST /device/{ninjaDeviceId}/windows-service/SupportForgeAgent/control
 list_agents(search=host)                   # status: online, fresh lastSeen
 connect_agent(agentId)                     # connects first try
 
-# For the stale-mapping variant:
-disconnect_agent(agentId="all")
+# For the stale-mapping variant: disconnect THIS agent only. Sessions are kept per
+# user, not per conversation, so "all" also ends agents other sessions are using.
+disconnect_agent(agentId=agentId)
 connect_agent(agentId)
 ```
 
