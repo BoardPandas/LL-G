@@ -143,7 +143,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Cloudflare index](kb/cloudflare/llms.txt): Cloudflare Workers, Hyperdrive, Pages, and Zero Trust / WARP (Cloudflare One) gotchas, plus a Realtime provisioning trap (42 entries)
 
 ### Docker
-- [Docker index](kb/docker/llms.txt): Docker / docker-compose image and orchestration gotchas (10 entries)
+- [Docker index](kb/docker/llms.txt): Docker / docker-compose image and orchestration gotchas (11 entries)
 
 ### NinjaOne
 - [NinjaOne index](kb/ninjaone/llms.txt): NinjaOne API v2 and MCP tool gotchas (11 entries)
@@ -296,7 +296,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [macOS index](kb/macos/llms.txt): Native macOS command, monitoring, and permission-state gotchas (10 entries)
 
 ### Redis
-- [Redis index](kb/redis/llms.txt): Redis concurrency and shared-key ownership gotchas (2 entries)
+- [Redis index](kb/redis/llms.txt): Redis concurrency and shared-key ownership gotchas (3 entries)
 
 ### Magic: The Gathering
 - [Magic: The Gathering index](kb/magic-tcg/llms.txt): Magic card-data, legality, rules-engine, deckbuilding, and proxy-rendering gotchas (4 entries)
