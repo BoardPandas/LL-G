@@ -21,13 +21,18 @@ the truncated text is wrong. Batching several tools into one call does not help:
 The underlying server may also refuse outright: Oneleet's `VendorList` (the shared catalog) returns
 "larger than the 1048576 bytes a tool result can carry" with `isError: true`.
 
-Images and audio are budgeted separately (`HUB_MAX_MEDIA_BYTES`, 750 KB per response by default) and are never
-byte-cut. Hub 0.38.0 and later move each `image` / `audio` block out of the JSON into its own content block after
-it, so the model sees a real image; the entry keeps a placeholder
-`[Image (image/webp, N bytes): attachment 1 of this response, after the JSON.]`. Over the budget (counted across
-the whole batch, in call order), past 20 blocks per response, or malformed, a block is replaced whole by
-`[Image omitted: ..., N bytes, over the Hub's 750 KB limit ...]`, listed in `truncation.media_omitted` (first
-five) and counted in `truncation.media_omitted_count`. Before 0.38.0, a screenshot sent as base64 text was
+Images and audio are budgeted separately (`HUB_MAX_MEDIA_BYTES`, 750 KB per response by default, measured as
+base64 as sent) and are never byte-cut. Hub 0.38.0 and later move each `image` / `audio` block out of the JSON into
+its own content block after it, so the model sees a real image; the entry keeps a placeholder
+`[Image (image/webp, N bytes base64): attachment 1 of this response, after the JSON.]`. Over the budget (counted
+across the whole batch, in call order), past 20 blocks per response, or malformed, a block is replaced whole by
+`[Image omitted: ..., N bytes base64, over the Hub's 750 KB limit ...]`, listed in `truncation.media_omitted`
+(first five, each with `base64_bytes`) and counted in `truncation.media_omitted_count`.
+
+Every media size the Hub states is the base64 length, about 4/3 of the decoded size a tool reports in its own
+JSON (ChromeMCP's `"bytes":72374` arrives beside the Hub's `96500 bytes base64` for the same screenshot). Compare
+like with like: decoded = base64 x 3/4, minus padding. Hub 0.38.0 printed the same number without the `base64`
+label and named the field `bytes`; 0.38.1 renamed it `base64_bytes`. Before 0.38.0, a screenshot sent as base64 text was
 byte-cut and unusable, and an `image` block was dropped silently whenever the result went over 100 KB.
 
 ## WRONG
