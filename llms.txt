@@ -62,7 +62,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Base UI index](kb/base-ui/llms.txt): Base UI (@base-ui-components/react) gotchas (3 entries)
 
 ### Accessibility
-- [Accessibility index](kb/accessibility/llms.txt): Accessibility gotchas (3 entries)
+- [Accessibility index](kb/accessibility/llms.txt): Accessibility gotchas (4 entries)
 
 ### CSS
 - [CSS index](kb/css/llms.txt): CSS rendering gotchas (15 entries)
@@ -278,7 +278,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [BlockNote index](kb/blocknote/llms.txt): BlockNote block-editor gotchas (ProseMirror duplication, Jest/Node interop, shadcn styling) (4 entries)
 
 ### Vitest
-- [Vitest index](kb/vitest/llms.txt): Vitest gotchas (17 entries)
+- [Vitest index](kb/vitest/llms.txt): Vitest gotchas (18 entries)
 
 ### Go
 - [Go index](kb/go/llms.txt): Go HTTP and concurrency gotchas (43 entries)
@@ -305,7 +305,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [docx index](kb/docx/llms.txt): Word OOXML / docx generation gotchas (2 entries)
 
 ### Browser Testing
-- [Browser Testing index](kb/browser/llms.txt): Browser test harness gotchas: pointer events, loaded-content readiness and markup-vs-rendered checks (12 entries)
+- [Browser Testing index](kb/browser/llms.txt): Browser test harness gotchas: pointer events, loaded-content readiness and markup-vs-rendered checks (13 entries)
 
 ### Image Generation
 - [Image Generation index](kb/image-gen/llms.txt): AI image generation gotchas: safety-filter triggers and unexpected output (4 entries)
