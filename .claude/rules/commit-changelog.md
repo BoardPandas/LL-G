@@ -6,7 +6,7 @@ alwaysApply: false
 
 # Pre-Commit: Changelog & Version Update
 
-Before every `git commit`, you MUST:
+Before every `git commit`, do the following.
 
 ## 1. Update CHANGELOG.md
 
@@ -39,7 +39,7 @@ Rules:
 - Every commit bumps at least **Patch**, no exceptions.
 - When a higher segment increments, all lower segments reset to 0.
 - If a commit includes both a feature and a bug fix, use the **highest** applicable bump (Minor in that case).
-- **NEVER bump Major autonomously.** Always ask the user for guidance before incrementing the Major version, even if the changes appear to be breaking. The user decides when a Major bump happens.
+- **Never bump Major autonomously.** Ask the user for guidance before incrementing the Major version, even if the changes appear to be breaking. The user decides when a Major bump happens.
 - If unsure between Minor and Patch, ask the user.
 
 ## 3. Stage Both Files

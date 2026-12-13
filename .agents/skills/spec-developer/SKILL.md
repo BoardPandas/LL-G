@@ -13,7 +13,7 @@ You have been asked to develop a detailed specification for a feature. Follow th
 
 ## Important: Plan in This Session, Execute in Another
 
-This skill produces a plan ONLY. It does not implement anything. The user will start a fresh session to execute the plan, keeping context clean.
+This skill produces a plan only. It does not implement anything. The user will start a fresh session to execute the plan, keeping context clean.
 
 ## Step 1: Explore the Codebase (Spec Developer Explorer variant)
 

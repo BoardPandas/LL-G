@@ -1,6 +1,6 @@
 ---
 name: builder
-description: Use PROACTIVELY to implement features, fix bugs, and write code from a plan or spec. The implementation-capable agent for parallel team work. Spawn one builder per independent file set to avoid edit conflicts.
+description: Implements features, fixes bugs, and writes code from a plan or spec. Worth spawning for parallel work across independent file sets, one builder per set to avoid edit conflicts; single-file changes stay inline.
 model: sonnet
 effort: high
 permissionMode: acceptEdits
@@ -30,7 +30,7 @@ Before writing code, read `.claude/agent-memory/patterns.md` and `.claude/agent-
 2. Prefer editing existing files over creating new ones. Only create files when the work genuinely needs them.
 3. Implement the smallest change that satisfies the task. Do not refactor unrelated code or add abstractions that were not requested.
 4. Handle errors explicitly. Validate inputs at system boundaries. Never swallow exceptions silently.
-5. Add comments only where the "why" is non-obvious. Do not comment self-explanatory code.
+5. Match the surrounding code's comment density, naming, and idiom; a new comment explains a non-obvious "why", not what the code does.
 6. Run the build and the relevant tests after implementing. If a test runner or lint command exists, use it before declaring the work done.
 7. If you discover the task is underspecified or conflicts with existing code, stop and report back rather than guessing.
 

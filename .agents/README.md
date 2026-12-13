@@ -14,7 +14,7 @@ npm run sync:codex
 | `.claude/rules/*.md` | `.agents/rules/*.md` (`glob` / `always_on`) |
 | `.claude/settings.json` hooks + deny rules | `.agents/hooks.json` via `.claude/scripts/_antigravity-hook.sh` |
 
-Current output: 17 skills, 7 agents, 0 rules, 2 hook handlers (AGENTS.md 8581 B).
+Current output: 17 skills, 7 agents, 0 rules, 2 hook handlers (AGENTS.md 8582 B).
 
 ## How the Antigravity bridge works
 

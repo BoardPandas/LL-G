@@ -11,6 +11,7 @@ Both the `init-repo` and `update-practices` skills read this file to get the lis
 - https://raw.githubusercontent.com/anthropics/skills/main/README.md
 - https://github.com/anthropics/anthropic-cookbook
 - https://raw.githubusercontent.com/anthropics/anthropic-cookbook/main/README.md
+- https://claude.dev/
 - https://github.com/anthropics/courses
 - https://raw.githubusercontent.com/anthropics/courses/master/README.md
 

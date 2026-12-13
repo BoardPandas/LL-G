@@ -41,7 +41,7 @@ WebFetch https://raw.githubusercontent.com/BoardPandas/BP/main/llms.txt
 
 Execute each CHECK item against the target repo to verify the practice isn't already applied.
 
-- If ALL checks pass: inform the user "This practice is already applied to <repo-name>" and stop.
+- If all checks pass: inform the user "This practice is already applied to <repo-name>" and stop.
 - If SOME checks pass: inform the user which parts are already in place and which are missing. Ask if they want to proceed with the missing parts only.
 - If NO checks pass: proceed to implementation.
 
