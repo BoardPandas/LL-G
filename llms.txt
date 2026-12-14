@@ -122,7 +122,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [cmd.exe index](kb/cmd/llms.txt): Windows cmd.exe gotchas, especially for zero-disk-space emergencies (2 entries)
 
 ### Windows
-- [Windows index](kb/windows/llms.txt): Windows OS administration gotchas (51 entries)
+- [Windows index](kb/windows/llms.txt): Windows OS administration gotchas (54 entries)
 
 ### Media Foundation (Windows)
 - [Media Foundation index](kb/media-foundation/llms.txt): IMFTransform / MFT gotchas, including for hand-written COM vtable callers (Go, Rust, C#) with no SDK headers to transcribe from (6 entries)
@@ -293,7 +293,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [DOM index](kb/dom/llms.txt): Framework-agnostic DOM gotchas (6 entries)
 
 ### macOS
-- [macOS index](kb/macos/llms.txt): Native macOS command, monitoring, and permission-state gotchas (10 entries)
+- [macOS index](kb/macos/llms.txt): Native macOS command, monitoring, and permission-state gotchas (12 entries)
 
 ### Redis
 - [Redis index](kb/redis/llms.txt): Redis concurrency and shared-key ownership gotchas (3 entries)
