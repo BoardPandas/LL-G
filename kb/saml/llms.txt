@@ -1,0 +1,7 @@
+# SAML Gotchas
+
+> Known SAML 2.0 service-provider patterns that cause silent failures or hard-to-debug errors.
+
+## Entries
+
+- [node-saml requests an AuthnContext by default, and Entra rejects it with AADSTS75011](node-saml-requested-authncontext-aadsts75011.md): Users who signed in passwordless or with MFA are refused; set disableRequestedAuthnContext: true. HIGH.

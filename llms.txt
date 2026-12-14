@@ -257,7 +257,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Kysely index](kb/kysely/llms.txt): Kysely query-builder and migrator gotchas (1 entry)
 
 ### React Native
-- [React Native index](kb/react-native/llms.txt): React Native + Expo gotchas (3 entries)
+- [React Native index](kb/react-native/llms.txt): React Native + Expo gotchas (4 entries)
 
 ### GitHub Actions
 - [GitHub Actions index](kb/github-actions/llms.txt): GitHub Actions CI workflow gotchas (22 entries)
@@ -272,7 +272,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [npm index](kb/npm/llms.txt): npm workspace gotchas (2 entries)
 
 ### Jest
-- [Jest index](kb/jest/llms.txt): Jest test-discovery gotchas for exact Next.js app-router paths containing route groups and dynamic segments, plus two test-double traps that both end in a false green (12 entries)
+- [Jest index](kb/jest/llms.txt): Jest test-discovery gotchas for exact Next.js app-router paths containing route groups and dynamic segments, plus two test-double traps that both end in a false green (13 entries)
 
 ### BlockNote
 - [BlockNote index](kb/blocknote/llms.txt): BlockNote block-editor gotchas (ProseMirror duplication, Jest/Node interop, shadcn styling) (4 entries)
@@ -334,8 +334,11 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 ### Authentication
 - [Authentication index](kb/auth/llms.txt): Framework-agnostic sign-in, throttling and session gotchas for a server that authenticates people itself (4 entries)
 
+### SAML
+- [SAML index](kb/saml/llms.txt): SAML 2.0 service-provider gotchas (1 entry)
+
 ### OAuth
-- [OAuth index](kb/oauth/llms.txt): Framework-agnostic OAuth 2.x authorization-server gotchas: redirects, codes, refresh tokens and client metadata (6 entries)
+- [OAuth index](kb/oauth/llms.txt): Framework-agnostic OAuth 2.x authorization-server gotchas: redirects, codes, refresh tokens and client metadata (7 entries)
 
 ### SMTP
 - [SMTP index](kb/smtp/llms.txt): SMTP submission-server, message-parsing and SASL gotchas (6 entries)
