@@ -140,7 +140,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [Teams/SharePoint index](kb/teams-sharepoint/llms.txt): Teams channel operations, file migrations, and SharePoint permissions (4 entries)
 
 ### Cloudflare
-- [Cloudflare index](kb/cloudflare/llms.txt): Cloudflare Workers, Hyperdrive, Pages, and Zero Trust / WARP (Cloudflare One) gotchas, plus a Realtime provisioning trap (43 entries)
+- [Cloudflare index](kb/cloudflare/llms.txt): Cloudflare Workers, Hyperdrive, Pages, and Zero Trust / WARP (Cloudflare One) gotchas, plus a Realtime provisioning trap (44 entries)
 
 ### Docker
 - [Docker index](kb/docker/llms.txt): Docker / docker-compose image and orchestration gotchas (11 entries)
@@ -344,7 +344,7 @@ LOW = style/convention, caught by linter -- skip unless explicitly asked
 - [SMTP index](kb/smtp/llms.txt): SMTP submission-server, message-parsing and SASL gotchas (6 entries)
 
 ### TLS
-- [TLS index](kb/tls/llms.txt): TLS certificate issuance (ACME / Let's Encrypt), renewal and reload gotchas (2 entries)
+- [TLS index](kb/tls/llms.txt): TLS certificate issuance (ACME / Let's Encrypt), renewal and reload gotchas (3 entries)
 
 ### Apple Configuration Profiles
 - [Apple Configuration Profiles index](kb/apple-configuration-profiles/llms.txt): Apple configuration profile (.mobileconfig) generation and signing gotchas (1 entry)
