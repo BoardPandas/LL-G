@@ -12,10 +12,11 @@ on:
   pull_request:
   workflow_dispatch:
 
+# GitHub first. Only the controller sets BP_LINUX_<run>_<attempt> for one trusted retry.
 jobs:
   check:
     name: Knowledge-base guards
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars[format('BP_LINUX_{0}_{1}', github.run_id, github.run_attempt)] == '1' && 'boardpandas-linux-backup' || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v7
 
