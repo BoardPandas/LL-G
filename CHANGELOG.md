@@ -7,6 +7,9 @@ and this project does not follow Semantic Versioning: it makes no versioned rele
 
 ## [Unreleased]
 
+### Added
+- New Graph API gotcha (HIGH): creating a SharePoint list or document library with `POST /sites/{id}/lists` needs `Sites.Manage.All`; `Sites.ReadWrite.All` returns 403 "Access denied" even though reads and file writes on the same site succeed, so the error reads like missing admin consent. Assigning the `Sites.Manage.All` app role makes the identical POST return 201 on the next call.
+
 ### Changed
 - Linux CI still starts on GitHub. Trusted runs can retry on a BoardPandas backup runner when GitHub cannot start a job or the run stays queued for ten minutes.
 - **Subagents are no longer pushed on every task, and capitalized emphasis is gone from the harness** (`.claude/agents/`, `.claude/rules/commit-changelog.md`, `doc-sync`, `init-repo`, `plan-repo`, `agy-execute-plan`, `apply-practice`, `spec-developer`, and the regenerated `AGENTS.md`, `.agents/`, `.codex/` mirrors), following Anthropic's "Unhobbling agent harnesses" (2026-12-08): agent descriptions say when a separate context is worth it in place of "Use PROACTIVELY", MUST/NEVER/ALWAYS/Do NOT/Read ALL are rewritten in plain case with every rule kept, the builder agent follows the surrounding code's comment density instead of defaulting to no comments, and `.claude/references/source-urls.md` lists the claude.dev blog feed. No `kb/` entry changed.
