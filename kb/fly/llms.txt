@@ -5,3 +5,4 @@
 ## Entries
 
 - [Staged Fly secrets reach hand-made Machines only through `fly deploy`](staged-secrets-reach-hand-made-machines-only-through-fly-deploy.md): `fly machine update --skip-start` leaves `fly secrets import --stage` secrets Staged, and `fly secrets deploy` refuses with "no machines available to deploy" on Machines made by `fly machine create`. One `fly deploy -c fly.toml -e KEY=VAL` applies them, but it may create a new Machine and volume, so find the data before destroying the leftovers. HIGH.
+- [`fly apps move` reports success when a Machine update failed](apps-move-reports-success-when-a-machine-update-failed.md): flyctl ignores the error from each Machine update, so the app changes organization while the Machine stays on the old private network and cannot reach `.internal` names. Compare `private_ip` prefixes after every move and repeat `fly machine update` on any Machine left behind. HIGH.
