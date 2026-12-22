@@ -8,6 +8,7 @@ and this project does not follow Semantic Versioning: it makes no versioned rele
 ## [Unreleased]
 
 ### Added
+- New Git gotcha (HIGH): `git fetch --depth=1` in a full clone writes the fetched tip to `.git/shallow`, so every worktree sees history end there and later `merge-base` calls and rebases fail with "no merge base". Use `--depth` only when the repository is already shallow, and repair with `git fetch --unshallow`.
 - New macOS gotcha (HIGH): macOS 27.3 moved the Accessibility grant to System & App Protection Override and shows no prompt to a program without an Apple entitlement, so a "Grant" button silently does nothing and the page still called Accessibility is a dead end.
 - New Graph API gotcha (HIGH): creating a SharePoint list or document library with `POST /sites/{id}/lists` needs `Sites.Manage.All`; `Sites.ReadWrite.All` returns 403 "Access denied" even though reads and file writes on the same site succeed, so the error reads like missing admin consent. Assigning the `Sites.Manage.All` app role makes the identical POST return 201 on the next call.
 
