@@ -8,6 +8,7 @@ and this project does not follow Semantic Versioning: it makes no versioned rele
 ## [Unreleased]
 
 ### Added
+- New Go gotcha (HIGH): `net/http` errors start with the full request URL, so logging one stores a working presigned link and a length limit cuts off the real cause. Unwrap `*url.Error` to its inner error before recording or truncating it.
 - New Fly.io gotcha (HIGH): `fly apps move` prints "successfully moved" and exits 0 even when a Machine update failed, which leaves that Machine on the old organization's private network. Compare `private_ip` after each move and repeat the Machine update by hand.
 - New Git gotcha (HIGH): `git fetch --depth=1` in a full clone writes the fetched tip to `.git/shallow`, so every worktree sees history end there and later `merge-base` calls and rebases fail with "no merge base". Use `--depth` only when the repository is already shallow, and repair with `git fetch --unshallow`.
 - New macOS gotcha (HIGH): macOS 27.3 moved the Accessibility grant to System & App Protection Override and shows no prompt to a program without an Apple entitlement, so a "Grant" button silently does nothing and the page still called Accessibility is a dead end.
