@@ -8,6 +8,8 @@ and this project does not follow Semantic Versioning: it makes no versioned rele
 ## [Unreleased]
 
 ### Added
+- New Postgres gotcha (HIGH): a major upgrade can change the text-search stemmer, so stored `tsvector` columns keep the old stems and searches for the affected words return nothing, although row counts and checksums match. Compare stored values with a fresh `to_tsvector` and rebuild the rows that differ.
+- New Postgres gotcha (HIGH): `= ANY(ARRAY(SELECT ...))` is never hashed, so a long list is compared with every row one element at a time. Join the unnested list and split any `OR` into a `UNION`.
 - New macOS gotcha (HIGH): `pkgutil --check-signature` never reads the notarization ticket stapled to a package and asks Apple instead, so a good new build can read as not notarized for minutes. Run `spctl --assess --type install` first, which registers the stapled ticket on the Mac, then let `pkgutil` decide.
 - New Go gotcha (HIGH): `net/http` errors start with the full request URL, so logging one stores a working presigned link and a length limit cuts off the real cause. Unwrap `*url.Error` to its inner error before recording or truncating it.
 - New Fly.io gotcha (HIGH): `fly apps move` prints "successfully moved" and exits 0 even when a Machine update failed, which leaves that Machine on the old organization's private network. Compare `private_ip` after each move and repeat the Machine update by hand.
