@@ -8,6 +8,7 @@ and this project does not follow Semantic Versioning: it makes no versioned rele
 ## [Unreleased]
 
 ### Added
+- New Windows gotcha (HIGH): hotpatches have lower revisions than the full update of the same day, so taking the lowest revision that fixes a CVE marks PCs on an older full update as current. Compare a device with hotpatches only when its own revision is a hotpatch's.
 - New Rust gotcha (HIGH): a loopback test server that sends many small frames one by one fails at random on macOS, because Nagle holds the tail until an acknowledgement macOS can delay by about 100 ms. Queue the frames and flush once, or set nodelay.
 - New Postgres gotcha (HIGH): `ON CONFLICT DO UPDATE ... WHERE` locks the conflicting row before it evaluates the `WHERE`, so an upsert that skips an unchanged row still takes a transaction id and waits for a disk flush. Filter unchanged rows in the `SELECT` and prove it with `pg_current_xact_id_if_assigned()`.
 - New Postgres gotcha (HIGH): a major upgrade can change the text-search stemmer, so stored `tsvector` columns keep the old stems and searches for the affected words return nothing, although row counts and checksums match. Compare stored values with a fresh `to_tsvector` and rebuild the rows that differ.
